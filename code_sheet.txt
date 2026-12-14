@@ -112,7 +112,7 @@ git push -u origin main
 '''
 
 
-GOOGLE_API_KEY = "AIzaSyDw5qM6vish4MvOXjd9vMh-8bFFfSaaHkA"
+GOOGLE_API_KEY = os.getenv("GOOGLE_API_KEY", "")
 
 picovoice access key: <set PICOVOICE_ACCESS_KEY in your environment>
 

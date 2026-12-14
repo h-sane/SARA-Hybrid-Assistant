@@ -14,8 +14,8 @@ GCP_PROJECT_ID = "sara-473219"
 
 # --- API Keys ---
 GOOGLE_API_KEY = os.getenv("GOOGLE_API_KEY", None)
-PICOVOICE_ACCESS_KEY = "9c7RE3aYRyioBNY83E44C+zQeZ7IGVT92y3kyJMnFznLLcI3WhxC8Q=="
-ELEVENLABS_API_KEY = "sk_98b4aef2c5f2e9e9b60a469562c9c0304f37fee7fe66e4a1"
+PICOVOICE_ACCESS_KEY = os.getenv("PICOVOICE_ACCESS_KEY", "")
+ELEVENLABS_API_KEY = os.getenv("ELEVENLABS_API_KEY", "")
 
 # --- Local Model Configuration ---
 OFFLINE_MODEL = "gemma:2b-instruct"

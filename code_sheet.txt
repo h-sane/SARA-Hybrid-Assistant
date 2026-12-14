@@ -114,9 +114,9 @@ git push -u origin main
 
 GOOGLE_API_KEY = "AIzaSyDw5qM6vish4MvOXjd9vMh-8bFFfSaaHkA"
 
-picovoice access key: 9c7RE3aYRyioBNY83E44C+zQeZ7IGVT92y3kyJMnFznLLcI3WhxC8Q==
+picovoice access key: <set PICOVOICE_ACCESS_KEY in your environment>
 
-SARA API Elevenlabs: sk_98b4aef2c5f2e9e9b60a469562c9c0304f37fee7fe66e4a1
+SARA API Elevenlabs: <set ELEVENLABS_API_KEY in your environment>
 
 Available voices:
 Name: Rachel, ID: 21m00Tcm4TlvDq8ikWAM
